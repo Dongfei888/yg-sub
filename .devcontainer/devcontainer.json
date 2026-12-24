@@ -1,0 +1,8 @@
+{
+  "name": "yg-vless",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "forwardPorts": [18080],
+  "portsAttributes": {"18080": {"label": "vless", "onAutoForward": "notify"}},
+  "postCreateCommand": "nohup python3 local-vless.py > /tmp/vless.log 2>&1 &",
+  "customizations": {"vscode": {"extensions": []}}
+}
