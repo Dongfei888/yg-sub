@@ -1,0 +1,8 @@
+{
+  "name": "yg-vless",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "forwardPorts": [18080],
+  "portsAttributes": {"18080": {"label": "vless", "onAutoForward": "notify"}},
+  "postCreateCommand": "python3 -m pip install --quiet --upgrade pip && echo READY",
+  "runArgs": ["--network=host"]
+}
