@@ -34,6 +34,7 @@ jobs:
           HOST=$(grep -oE 'https://[a-z0-9-]+\.free\.pinggy\.net' /tmp/pgout.txt | head -1 | sed 's|https://||')
           if [ -z "$HOST" ]; then echo "NO_HOST - keep existing sub"; exit 0; fi
           IP=$(python3 -c "import socket;print(socket.getaddrinfo('$HOST',443,family=socket.AF_INET,type=socket.SOCK_STREAM)[0][4][0])")
+          echo '"$HOST": "$IP"' >> /etc/hosts 2>/dev/null || true
           echo "HOST=$HOST IP=$IP"
           printf 'vless://%s@%s:443?encryption=none&security=tls&type=ws&host=%s&path=%%2Fcf&sni=%s&fp=chrome#YG-AUTO-VLESS\n' "$UUID" "$IP" "$HOST" "$HOST" > sub.txt
           printf 'trojan://%s@%s:443?security=tls&type=ws&host=%s&path=%%2Fcf&sni=%s&fp=chrome#YG-AUTO-Trojan\n' "$PASS" "$IP" "$HOST" "$HOST" >> sub.txt
