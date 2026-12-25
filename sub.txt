@@ -1,2 +1,2 @@
-vless://e62e7d33-e124-4884-9d4f-67be3b0de3ee@194.213.18.243:443?encryption=none&security=tls&type=ws&host=fgzre-36-25-55-91.free.pinggy.net&path=%2Fcf&sni=fgzre-36-25-55-91.free.pinggy.net&fp=chrome#%F0%9F%92%A6%20PINGGY%20VLESS
-trojan://ygcf2026pass@194.213.18.243:443?security=tls&type=ws&host=fgzre-36-25-55-91.free.pinggy.net&path=%2Fcf&sni=fgzre-36-25-55-91.free.pinggy.net&fp=chrome#%F0%9F%92%A6%20PINGGY%20Trojan
+vless://e62e7d33-e124-4884-9d4f-67be3b0de3ee@139.162.58.86:443?encryption=none&security=tls&type=ws&host=qopya-23-97-62-115.free.pinggy.net&path=%2Fcf&sni=qopya-23-97-62-115.free.pinggy.net&fp=chrome#%F0%9F%92%A6%20PINGGY-CODESPACE%20VLESS
+trojan://ygcf2026pass@139.162.58.86:443?security=tls&type=ws&host=qopya-23-97-62-115.free.pinggy.net&path=%2Fcf&sni=qopya-23-97-62-115.free.pinggy.net&fp=chrome#%F0%9F%92%A6%20PINGGY-CODESPACE%20Trojan
