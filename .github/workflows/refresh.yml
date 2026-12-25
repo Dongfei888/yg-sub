@@ -29,8 +29,7 @@ jobs:
           done
           sleep 10
           echo IyEvYmluL3NoCnBraWxsIC1mICdbYV1waW5nZ3kuaW8nIHx8IHRydWUKc2xlZXAgMQpub2h1cCBweXRob24zIC9ob21lL2NvZGVzcGFjZS9sb2NhbC12bGVzcy5weSA+L3RtcC92bGVzcy5sb2cgMj4mMSAmCm5vaHVwIHNzaCAtdHQgLXAgNDQzIC1vIFN0cmljdEhvc3RLZXlDaGVja2luZz1ubyAtbyBTZXJ2ZXJBbGl2ZUludGVydmFsPTE1IC1SMDoxMjcuMC4wLjE6MTgwODEgYS5waW5nZ3kuaW8gPi90bXAvcGcubG9nIDI+JjEgJgpzbGVlcCAxOApjYXQgL3RtcC9wZy5sb2cK | base64 -d > /tmp/start_pg.sh
-          chmod +x /tmp/start_pg.sh
-          gh cs ssh -c $CS_NAME -- 'sh /tmp/start_pg.sh' > /tmp/pgout.txt || true
+          gh cs ssh -c $CS_NAME -- 'cat > /tmp/start_pg.sh && sh /tmp/start_pg.sh' < /tmp/start_pg.sh > /tmp/pgout.txt || true
           cat /tmp/pgout.txt
           HOST=$(grep -oE 'https://[a-z0-9-]+\.free\.pinggy\.net' /tmp/pgout.txt | head -1 | sed 's|https://||')
           if [ -z "$HOST" ]; then echo "NO_HOST - keep existing sub"; exit 0; fi
