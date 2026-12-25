@@ -87,7 +87,7 @@
     {
       "name": "💦 1 - VLESS - Domain : 443",
       "type": "vless",
-      "server": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev",
+      "server": "194.213.18.243",
       "port": 443,
       "ip-version": "ipv4-prefer",
       "tfo": false,
@@ -95,7 +95,7 @@
       "uuid": "e62e7d33-e124-4884-9d4f-67be3b0de3ee",
       "packet-encoding": "",
       "tls": true,
-      "servername": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev",
+      "servername": "fgzre-36-25-55-91.free.pinggy.net",
       "client-fingerprint": "chrome",
       "skip-cert-verify": false,
       "alpn": [
@@ -107,14 +107,14 @@
         "max-early-data": 2560,
         "early-data-header-name": "Sec-WebSocket-Protocol",
         "headers": {
-          "Host": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev"
+          "Host": "fgzre-36-25-55-91.free.pinggy.net"
         }
       }
     },
     {
       "name": "💦 2 - VLESS - Domain : 443",
       "type": "vless",
-      "server": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev",
+      "server": "194.213.18.243",
       "port": 443,
       "ip-version": "ipv4-prefer",
       "tfo": false,
@@ -122,7 +122,7 @@
       "uuid": "e62e7d33-e124-4884-9d4f-67be3b0de3ee",
       "packet-encoding": "",
       "tls": true,
-      "servername": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev",
+      "servername": "fgzre-36-25-55-91.free.pinggy.net",
       "client-fingerprint": "chrome",
       "skip-cert-verify": false,
       "alpn": [
@@ -134,279 +134,9 @@
         "max-early-data": 2560,
         "early-data-header-name": "Sec-WebSocket-Protocol",
         "headers": {
-          "Host": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev"
+          "Host": "fgzre-36-25-55-91.free.pinggy.net"
         }
       }
-    },
-    {
-      "name": "💦 3 - VLESS - IPv4 : 443",
-      "type": "vless",
-      "server": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev",
-      "port": 443,
-      "ip-version": "ipv4-prefer",
-      "tfo": false,
-      "udp": false,
-      "uuid": "e62e7d33-e124-4884-9d4f-67be3b0de3ee",
-      "packet-encoding": "",
-      "tls": true,
-      "servername": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev",
-      "client-fingerprint": "chrome",
-      "skip-cert-verify": false,
-      "alpn": [
-        "http/1.1"
-      ],
-      "network": "ws",
-      "ws-opts": {
-        "path": "/eyJqdW5rIjoiaFBxeDZxbUQiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W119",
-        "max-early-data": 2560,
-        "early-data-header-name": "Sec-WebSocket-Protocol",
-        "headers": {
-          "Host": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev"
-        }
-      }
-    },
-    {
-      "name": "💦 4 - VLESS - IPv4 : 443",
-      "type": "vless",
-      "server": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev",
-      "port": 443,
-      "ip-version": "ipv4-prefer",
-      "tfo": false,
-      "udp": false,
-      "uuid": "e62e7d33-e124-4884-9d4f-67be3b0de3ee",
-      "packet-encoding": "",
-      "tls": true,
-      "servername": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev",
-      "client-fingerprint": "chrome",
-      "skip-cert-verify": false,
-      "alpn": [
-        "http/1.1"
-      ],
-      "network": "ws",
-      "ws-opts": {
-        "path": "/eyJqdW5rIjoid3lEZ0F4a3ZKQWEiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W119",
-        "max-early-data": 2560,
-        "early-data-header-name": "Sec-WebSocket-Protocol",
-        "headers": {
-          "Host": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev"
-        }
-      }
-    },
-    {
-      "name": "💦 5 - VLESS - IPv6 : 443",
-      "type": "vless",
-      "server": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev",
-      "port": 443,
-      "ip-version": "ipv4-prefer",
-      "tfo": false,
-      "udp": false,
-      "uuid": "e62e7d33-e124-4884-9d4f-67be3b0de3ee",
-      "packet-encoding": "",
-      "tls": true,
-      "servername": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev",
-      "client-fingerprint": "chrome",
-      "skip-cert-verify": false,
-      "alpn": [
-        "http/1.1"
-      ],
-      "network": "ws",
-      "ws-opts": {
-        "path": "/eyJqdW5rIjoiMm9naU9uTnUiLCJwcm90b2NvbCI6InZsIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W119",
-        "max-early-data": 2560,
-        "early-data-header-name": "Sec-WebSocket-Protocol",
-        "headers": {
-          "Host": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev"
-        }
-      }
-    },
-    {
-      "name": "💦 6 - VLESS - IPv6 : 443",
-      "type": "vless",
-      "server": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev",
-      "port": 443,
-      "ip-version": "ipv4-prefer",
-      "tfo": false,
-      "udp": false,
-      "uuid": "e62e7d33-e124-4884-9d4f-67be3b0de3ee",
-      "packet-encoding": "",
-      "tls": true,
-      "servername": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev",
-      "client-fingerprint": "chrome",
-      "skip-cert-verify": false,
-      "alpn": [
-        "http/1.1"
-      ],
-      "network": "ws",
-      "ws-opts": {
-        "path": "/eyJqdW5rIjoidzNOZkNScGNOTUNGTTdTZyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=",
-        "max-early-data": 2560,
-        "early-data-header-name": "Sec-WebSocket-Protocol",
-        "headers": {
-          "Host": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev"
-        }
-      }
-    },
-    {
-      "name": "💦 1 - Trojan - Domain : 443",
-      "type": "trojan",
-      "server": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev",
-      "port": 443,
-      "ip-version": "ipv4-prefer",
-      "tfo": false,
-      "udp": false,
-      "password": "ygcf2026pass",
-      "tls": true,
-      "sni": "YG-cf-2026.DoNGFEIZHAO67.wORkErS.dEV",
-      "client-fingerprint": "chrome",
-      "skip-cert-verify": false,
-      "alpn": [
-        "http/1.1"
-      ],
-      "network": "ws",
-      "ws-opts": {
-        "path": "/eyJqdW5rIjoiMlJnWUJUUzJXa0xhbUMzZSIsInByb3RvY29sIjoidHIiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=",
-        "max-early-data": 2560,
-        "early-data-header-name": "Sec-WebSocket-Protocol",
-        "headers": {
-          "Host": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev"
-        }
-      },
-      "servername": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev"
-    },
-    {
-      "name": "💦 2 - Trojan - Domain : 443",
-      "type": "trojan",
-      "server": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev",
-      "port": 443,
-      "ip-version": "ipv4-prefer",
-      "tfo": false,
-      "udp": false,
-      "password": "ygcf2026pass",
-      "tls": true,
-      "sni": "yG-CF-2026.dONGFeIzhao67.WORkERS.Dev",
-      "client-fingerprint": "chrome",
-      "skip-cert-verify": false,
-      "alpn": [
-        "http/1.1"
-      ],
-      "network": "ws",
-      "ws-opts": {
-        "path": "/eyJqdW5rIjoiV1NhanR2OUU3IiwicHJvdG9jb2wiOiJ0ciIsIm1vZGUiOiJwcm94eWlwIiwicGFuZWxJUHMiOltdfQ==",
-        "max-early-data": 2560,
-        "early-data-header-name": "Sec-WebSocket-Protocol",
-        "headers": {
-          "Host": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev"
-        }
-      },
-      "servername": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev"
-    },
-    {
-      "name": "💦 3 - Trojan - IPv4 : 443",
-      "type": "trojan",
-      "server": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev",
-      "port": 443,
-      "ip-version": "ipv4-prefer",
-      "tfo": false,
-      "udp": false,
-      "password": "ygcf2026pass",
-      "tls": true,
-      "sni": "yg-cf-2026.DonGFeIzHAo67.wOrKeRs.DEv",
-      "client-fingerprint": "chrome",
-      "skip-cert-verify": false,
-      "alpn": [
-        "http/1.1"
-      ],
-      "network": "ws",
-      "ws-opts": {
-        "path": "/eyJqdW5rIjoiZVlVc2gyeWFGIiwicHJvdG9jb2wiOiJ0ciIsIm1vZGUiOiJwcm94eWlwIiwicGFuZWxJUHMiOltdfQ==",
-        "max-early-data": 2560,
-        "early-data-header-name": "Sec-WebSocket-Protocol",
-        "headers": {
-          "Host": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev"
-        }
-      },
-      "servername": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev"
-    },
-    {
-      "name": "💦 4 - Trojan - IPv4 : 443",
-      "type": "trojan",
-      "server": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev",
-      "port": 443,
-      "ip-version": "ipv4-prefer",
-      "tfo": false,
-      "udp": false,
-      "password": "ygcf2026pass",
-      "tls": true,
-      "sni": "yg-Cf-2026.dOngfeizhAO67.WorKErS.DEV",
-      "client-fingerprint": "chrome",
-      "skip-cert-verify": false,
-      "alpn": [
-        "http/1.1"
-      ],
-      "network": "ws",
-      "ws-opts": {
-        "path": "/eyJqdW5rIjoiQVFRd3p5UnN0TDFkVnQiLCJwcm90b2NvbCI6InRyIiwibW9kZSI6InByb3h5aXAiLCJwYW5lbElQcyI6W119",
-        "max-early-data": 2560,
-        "early-data-header-name": "Sec-WebSocket-Protocol",
-        "headers": {
-          "Host": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev"
-        }
-      },
-      "servername": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev"
-    },
-    {
-      "name": "💦 5 - Trojan - IPv6 : 443",
-      "type": "trojan",
-      "server": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev",
-      "port": 443,
-      "ip-version": "ipv4-prefer",
-      "tfo": false,
-      "udp": false,
-      "password": "ygcf2026pass",
-      "tls": true,
-      "sni": "yg-cf-2026.doNGfEiZhAO67.workerS.DEV",
-      "client-fingerprint": "chrome",
-      "skip-cert-verify": false,
-      "alpn": [
-        "http/1.1"
-      ],
-      "network": "ws",
-      "ws-opts": {
-        "path": "/eyJqdW5rIjoiT2Q0T0JVQlJwMTVUZ0hYMiIsInByb3RvY29sIjoidHIiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=",
-        "max-early-data": 2560,
-        "early-data-header-name": "Sec-WebSocket-Protocol",
-        "headers": {
-          "Host": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev"
-        }
-      },
-      "servername": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev"
-    },
-    {
-      "name": "💦 6 - Trojan - IPv6 : 443",
-      "type": "trojan",
-      "server": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev",
-      "port": 443,
-      "ip-version": "ipv4-prefer",
-      "tfo": false,
-      "udp": false,
-      "password": "ygcf2026pass",
-      "tls": true,
-      "sni": "Yg-cF-2026.DONgfEizhAO67.WORkerS.deV",
-      "client-fingerprint": "chrome",
-      "skip-cert-verify": false,
-      "alpn": [
-        "http/1.1"
-      ],
-      "network": "ws",
-      "ws-opts": {
-        "path": "/eyJqdW5rIjoibDNjVzZyR01yZjh2IiwicHJvdG9jb2wiOiJ0ciIsIm1vZGUiOiJwcm94eWlwIiwicGFuZWxJUHMiOltdfQ==",
-        "max-early-data": 2560,
-        "early-data-header-name": "Sec-WebSocket-Protocol",
-        "headers": {
-          "Host": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev"
-        }
-      },
-      "servername": "psychic-fiesta-g4jwqrjgvrq9hwpv9-18081.app.github.dev"
     }
   ],
   "proxy-groups": [
