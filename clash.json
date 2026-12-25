@@ -87,15 +87,15 @@
     {
       "name": "💦 1 - VLESS - Domain : 443",
       "type": "vless",
-      "server": "139.162.58.86",
+      "server": "192.46.230.162",
       "port": 443,
       "ip-version": "ipv4-prefer",
       "tfo": false,
       "udp": false,
       "uuid": "e62e7d33-e124-4884-9d4f-67be3b0de3ee",
       "packet-encoding": "",
-      "tls": true,
-      "servername": "qopya-23-97-62-115.free.pinggy.net",
+      "tls": false,
+      "servername": "YG-CF-2026.dOngfEIZHao67.WOrkerS.dEV",
       "client-fingerprint": "chrome",
       "skip-cert-verify": false,
       "alpn": [
@@ -107,22 +107,22 @@
         "max-early-data": 2560,
         "early-data-header-name": "Sec-WebSocket-Protocol",
         "headers": {
-          "Host": "qopya-23-97-62-115.free.pinggy.net"
+          "Host": "nphxc-23-97-62-115.free.pinggy.net"
         }
       }
     },
     {
       "name": "💦 2 - VLESS - Domain : 443",
       "type": "vless",
-      "server": "139.162.58.86",
+      "server": "192.46.230.162",
       "port": 443,
       "ip-version": "ipv4-prefer",
       "tfo": false,
       "udp": false,
       "uuid": "e62e7d33-e124-4884-9d4f-67be3b0de3ee",
       "packet-encoding": "",
-      "tls": true,
-      "servername": "qopya-23-97-62-115.free.pinggy.net",
+      "tls": false,
+      "servername": "YG-cf-2026.DongfEizhao67.wORkERS.dEV",
       "client-fingerprint": "chrome",
       "skip-cert-verify": false,
       "alpn": [
@@ -134,7 +134,7 @@
         "max-early-data": 2560,
         "early-data-header-name": "Sec-WebSocket-Protocol",
         "headers": {
-          "Host": "qopya-23-97-62-115.free.pinggy.net"
+          "Host": "nphxc-23-97-62-115.free.pinggy.net"
         }
       }
     }
