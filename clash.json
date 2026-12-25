@@ -87,7 +87,7 @@
     {
       "name": "💦 1 - VLESS - Domain : 443",
       "type": "vless",
-      "server": "194.213.18.243",
+      "server": "139.162.58.86",
       "port": 443,
       "ip-version": "ipv4-prefer",
       "tfo": false,
@@ -95,7 +95,7 @@
       "uuid": "e62e7d33-e124-4884-9d4f-67be3b0de3ee",
       "packet-encoding": "",
       "tls": true,
-      "servername": "fgzre-36-25-55-91.free.pinggy.net",
+      "servername": "qopya-23-97-62-115.free.pinggy.net",
       "client-fingerprint": "chrome",
       "skip-cert-verify": false,
       "alpn": [
@@ -107,14 +107,14 @@
         "max-early-data": 2560,
         "early-data-header-name": "Sec-WebSocket-Protocol",
         "headers": {
-          "Host": "fgzre-36-25-55-91.free.pinggy.net"
+          "Host": "qopya-23-97-62-115.free.pinggy.net"
         }
       }
     },
     {
       "name": "💦 2 - VLESS - Domain : 443",
       "type": "vless",
-      "server": "194.213.18.243",
+      "server": "139.162.58.86",
       "port": 443,
       "ip-version": "ipv4-prefer",
       "tfo": false,
@@ -122,7 +122,7 @@
       "uuid": "e62e7d33-e124-4884-9d4f-67be3b0de3ee",
       "packet-encoding": "",
       "tls": true,
-      "servername": "fgzre-36-25-55-91.free.pinggy.net",
+      "servername": "qopya-23-97-62-115.free.pinggy.net",
       "client-fingerprint": "chrome",
       "skip-cert-verify": false,
       "alpn": [
@@ -134,7 +134,7 @@
         "max-early-data": 2560,
         "early-data-header-name": "Sec-WebSocket-Protocol",
         "headers": {
-          "Host": "fgzre-36-25-55-91.free.pinggy.net"
+          "Host": "qopya-23-97-62-115.free.pinggy.net"
         }
       }
     }
