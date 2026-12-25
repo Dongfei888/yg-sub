@@ -1,0 +1,36 @@
+name: Refresh pinggy VLESS
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Renew pinggy and publish subscription
+        env:
+          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          CS_NAME: psychic-fiesta-g4jwqrjgvrq9hwpv9
+          UUID: e62e7d33-e124-4884-9d4f-67be3b0de3ee
+          PASS: ygcf2026pass
+        run: |
+          gh api -X POST /user/codespaces/$CS_NAME/start >/dev/null || true
+          sleep 30
+          gh cs ssh -c $CS_NAME -- 'pkill -f a.pinggy.io || true; sleep 1; nohup python3 /home/codespace/local-vless.py >/tmp/vless.log 2>&1 & nohup ssh -tt -p 443 -o StrictHostKeyChecking=no -o ServerAliveInterval=15 -R0:127.0.0.1:18081 a.pinggy.io >/tmp/pg.log 2>&1 & sleep 15; cat /tmp/pg.log' > /tmp/pgout.txt
+          cat /tmp/pgout.txt
+          HOST=$(grep -oE 'https://[a-z0-9-]+\.free\.pinggy\.net' /tmp/pgout.txt | head -1 | sed 's|https://||')
+          test -n "$HOST"
+          IP=$(python3 -c "import socket;print(socket.getaddrinfo('$HOST',443,family=socket.AF_INET,type=socket.SOCK_STREAM)[0][4][0])")
+          echo "HOST=$HOST IP=$IP"
+          printf 'vless://%s@%s:443?encryption=none&security=tls&type=ws&host=%s&path=%%2Fcf&sni=%s&fp=chrome#YG-AUTO-VLESS\n' "$UUID" "$IP" "$HOST" "$HOST" > sub.txt
+          printf 'trojan://%s@%s:443?security=tls&type=ws&host=%s&path=%%2Fcf&sni=%s&fp=chrome#YG-AUTO-Trojan\n' "$PASS" "$IP" "$HOST" "$HOST" >> sub.txt
+          base64 -w0 sub.txt > sub.b64
+          echo "" >> sub.b64
+          git config user.name yg-bot
+          git config user.email yg-bot@users.noreply.github.com
+          git add -f sub.txt sub.b64
+          git commit -m "auto refresh $HOST" || true
+          git push
