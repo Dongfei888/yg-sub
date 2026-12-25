@@ -12,13 +12,13 @@ jobs:
       - uses: actions/checkout@v4
       - name: Renew pinggy and publish subscription
         env:
-          GH_TOKEN: ${{ secrets.GH_TOKEN }}
+          CS_TOKEN: ${{ secrets.GH_TOKEN }}
           CS_NAME: psychic-fiesta-g4jwqrjgvrq9hwpv9
           UUID: e62e7d33-e124-4884-9d4f-67be3b0de3ee
           PASS: ygcf2026pass
         run: |
           gh --version
-          echo "$GH_TOKEN" | gh auth login --with-token
+          echo "$CS_TOKEN" | gh auth login --with-token
           gh auth status
           gh api -X POST /user/codespaces/$CS_NAME/start >/dev/null || true
           for i in $(seq 1 20); do
