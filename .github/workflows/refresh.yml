@@ -18,6 +18,8 @@ jobs:
           PASS: ygcf2026pass
         run: |
           gh --version
+          echo "$GH_TOKEN" | gh auth login --with-token
+          gh auth status
           gh api -X POST /user/codespaces/$CS_NAME/start >/dev/null || true
           for i in $(seq 1 20); do
             ST=$(gh api /user/codespaces/$CS_NAME --jq .state 2>/dev/null || echo unknown)
