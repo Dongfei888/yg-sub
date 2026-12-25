@@ -28,7 +28,7 @@ jobs:
             sleep 10
           done
           sleep 10
-          gh cs ssh -c $CS_NAME -- 'pkill -f a.pinggy.io || true; sleep 1; nohup python3 /home/codespace/local-vless.py >/tmp/vless.log 2>&1 & nohup ssh -tt -p 443 -o StrictHostKeyChecking=no -o ServerAliveInterval=15 -R0:127.0.0.1:18081 a.pinggy.io >/tmp/pg.log 2>&1 & sleep 18; cat /tmp/pg.log' > /tmp/pgout.txt || true
+          gh cs ssh --debug -c $CS_NAME -- 'pkill -f a.pinggy.io || true; sleep 1; nohup python3 /home/codespace/local-vless.py >/tmp/vless.log 2>&1 & nohup ssh -tt -p 443 -o StrictHostKeyChecking=no -o ServerAliveInterval=15 -R0:127.0.0.1:18081 a.pinggy.io >/tmp/pg.log 2>&1 & sleep 18; cat /tmp/pg.log' > /tmp/pgout.txt || true
           cat /tmp/pgout.txt
           HOST=$(grep -oE 'https://[a-z0-9-]+\.free\.pinggy\.net' /tmp/pgout.txt | head -1 | sed 's|https://||')
           if [ -z "$HOST" ]; then echo "NO_HOST - keep existing sub"; exit 0; fi
