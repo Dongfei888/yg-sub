@@ -17,12 +17,19 @@ jobs:
           UUID: e62e7d33-e124-4884-9d4f-67be3b0de3ee
           PASS: ygcf2026pass
         run: |
+          gh --version
           gh api -X POST /user/codespaces/$CS_NAME/start >/dev/null || true
-          sleep 30
-          gh cs ssh -c $CS_NAME -- 'pkill -f a.pinggy.io || true; sleep 1; nohup python3 /home/codespace/local-vless.py >/tmp/vless.log 2>&1 & nohup ssh -tt -p 443 -o StrictHostKeyChecking=no -o ServerAliveInterval=15 -R0:127.0.0.1:18081 a.pinggy.io >/tmp/pg.log 2>&1 & sleep 15; cat /tmp/pg.log' > /tmp/pgout.txt
+          for i in $(seq 1 20); do
+            ST=$(gh api /user/codespaces/$CS_NAME --jq .state 2>/dev/null || echo unknown)
+            echo "codespace state: $ST"
+            [ "$ST" = "Available" ] && break
+            sleep 10
+          done
+          sleep 10
+          gh cs ssh -c $CS_NAME -- 'pkill -f a.pinggy.io || true; sleep 1; nohup python3 /home/codespace/local-vless.py >/tmp/vless.log 2>&1 & nohup ssh -tt -p 443 -o StrictHostKeyChecking=no -o ServerAliveInterval=15 -R0:127.0.0.1:18081 a.pinggy.io >/tmp/pg.log 2>&1 & sleep 18; cat /tmp/pg.log' > /tmp/pgout.txt || true
           cat /tmp/pgout.txt
           HOST=$(grep -oE 'https://[a-z0-9-]+\.free\.pinggy\.net' /tmp/pgout.txt | head -1 | sed 's|https://||')
-          test -n "$HOST"
+          if [ -z "$HOST" ]; then echo "NO_HOST - keep existing sub"; exit 0; fi
           IP=$(python3 -c "import socket;print(socket.getaddrinfo('$HOST',443,family=socket.AF_INET,type=socket.SOCK_STREAM)[0][4][0])")
           echo "HOST=$HOST IP=$IP"
           printf 'vless://%s@%s:443?encryption=none&security=tls&type=ws&host=%s&path=%%2Fcf&sni=%s&fp=chrome#YG-AUTO-VLESS\n' "$UUID" "$IP" "$HOST" "$HOST" > sub.txt
