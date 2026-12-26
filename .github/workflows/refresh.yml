@@ -46,3 +46,7 @@ jobs:
           git add -f sub.txt sub.b64
           git commit -m "auto refresh $HOST" || true
           git push
+          git worktree add /tmp/ghpages gh-pages
+          cp sub.txt sub.b64 /tmp/ghpages/
+          (cd /tmp/ghpages && git add -f sub.txt sub.b64 && git commit -m "pages $HOST" && git push)
+          git worktree remove /tmp/ghpages --force
