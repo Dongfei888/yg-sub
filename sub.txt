@@ -1,1 +1,2 @@
-vless://e62e7d33-e124-4884-9d4f-67be3b0de3ee@yg-vless.1223620575.workers.dev:443?encryption=none&security=tls&type=ws&host=yg-vless.1223620575.workers.dev&path=%2Fcf&sni=yg-vless.1223620575.workers.dev&fp=chrome#YG-CF-WORKER
+vless://e62e7d33-e124-4884-9d4f-67be3b0de3ee@139.162.8.164:443?encryption=none&security=tls&type=ws&host=uaxdg-23-97-62-113.free.pinggy.net&path=%2Fcf&sni=uaxdg-23-97-62-113.free.pinggy.net&fp=chrome&udp=false#YG-AUTO-VLESS
+trojan://ygcf2026pass@139.162.8.164:443?security=tls&type=ws&host=uaxdg-23-97-62-113.free.pinggy.net&path=%2Fcf&sni=uaxdg-23-97-62-113.free.pinggy.net&fp=chrome&udp=false#YG-AUTO-Trojan
