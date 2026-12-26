@@ -74,6 +74,8 @@ async def handle_ws(reader, writer):
             rr, ww = await asyncio.open_connection(host, port)
         except Exception as e:
             writer.close(); return
+        send_msg(bytes([0, 0]))  # VLESS response header: ver=0, addon_len=0
+        await writer.drain()
         if payload:
             ww.write(payload); await ww.drain()
         t1 = asyncio.create_task(tcp_to_ws(rr))
