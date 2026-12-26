@@ -1,0 +1,2 @@
+vless://e62e7d33-e124-4884-9d4f-67be3b0de3ee@172.236.136.154:443?encryption=none&security=tls&type=ws&host=skcnd-23-97-62-117.free.pinggy.net&path=%2Fcf&sni=skcnd-23-97-62-117.free.pinggy.net&fp=chrome#YG-AUTO-VLESS
+trojan://ygcf2026pass@172.236.136.154:443?security=tls&type=ws&host=skcnd-23-97-62-117.free.pinggy.net&path=%2Fcf&sni=skcnd-23-97-62-117.free.pinggy.net&fp=chrome#YG-AUTO-Trojan
