@@ -4,16 +4,7 @@ import asyncio, uuid, struct, socket
 
 UUID = uuid.UUID('e62e7d33-e124-4884-9d4f-67be3b0de3ee').bytes
 
-async def relay(r, w):
-    try:
-        while True:
-            d = await r.read(65536)
-            if not d: break
-            w.write(d); await w.drain()
-    except Exception: pass
-    finally:
-        try: w.close()
-        except Exception: pass
+
 
 async def handle_ws(reader, writer):
     try:
@@ -58,6 +49,14 @@ async def handle_ws(reader, writer):
             elif n < 65536: hdr = bytes([0x81,126])+struct.pack('!H',n)
             else: hdr = bytes([0x81,127])+struct.pack('!Q',n)
             writer.write(hdr+payload)
+        async def tcp_to_ws(r):
+            try:
+                while True:
+                    d = await r.read(65536)
+                    if not d: break
+                    send_msg(d)
+                    await writer.drain()
+            except Exception: pass
         first = await recv_msg()
         if not first or len(first) < 20 or first[0] != 0 or first[1:17] != UUID:
             writer.close(); return
@@ -77,7 +76,7 @@ async def handle_ws(reader, writer):
             writer.close(); return
         if payload:
             ww.write(payload); await ww.drain()
-        t1 = asyncio.create_task(relay(rr, writer))
+        t1 = asyncio.create_task(tcp_to_ws(rr))
         async def ws_to_tcp():
             try:
                 while True:
@@ -98,7 +97,7 @@ async def handle_ws(reader, writer):
         except Exception: pass
 
 async def main():
-    srv = await asyncio.start_server(handle_ws, '127.0.0.1', 18080)
+    srv = await asyncio.start_server(handle_ws, '127.0.0.1', 18082)
     print('LOCAL VLESS WS READY 127.0.0.1:8080', flush=True)
     async with srv: await srv.serve_forever()
 
