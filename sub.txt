@@ -1,2 +1,2 @@
-vless://e62e7d33-e124-4884-9d4f-67be3b0de3ee@139.162.8.164:443?encryption=none&security=tls&type=ws&host=mbcbj-23-97-62-113.free.pinggy.net&path=%2Fcf&sni=mbcbj-23-97-62-113.free.pinggy.net&fp=chrome&udp=false#YG-AUTO-VLESS
-trojan://ygcf2026pass@139.162.8.164:443?security=tls&type=ws&host=mbcbj-23-97-62-113.free.pinggy.net&path=%2Fcf&sni=mbcbj-23-97-62-113.free.pinggy.net&fp=chrome&udp=false#YG-AUTO-Trojan
+vless://e62e7d33-e124-4884-9d4f-67be3b0de3ee@192.46.230.162:443?encryption=none&security=tls&type=ws&host=dqjtm-23-97-62-147.free.pinggy.net&path=%2Fcf&sni=dqjtm-23-97-62-147.free.pinggy.net&fp=chrome&udp=false#YG-AUTO-VLESS
+trojan://ygcf2026pass@192.46.230.162:443?security=tls&type=ws&host=dqjtm-23-97-62-147.free.pinggy.net&path=%2Fcf&sni=dqjtm-23-97-62-147.free.pinggy.net&fp=chrome&udp=false#YG-AUTO-Trojan
