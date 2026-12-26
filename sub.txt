@@ -1,2 +1,2 @@
-vless://e62e7d33-e124-4884-9d4f-67be3b0de3ee@172.237.65.217:443?encryption=none&security=tls&type=ws&host=vretu-23-97-62-117.free.pinggy.net&path=%2Fcf&sni=vretu-23-97-62-117.free.pinggy.net&fp=chrome&udp=false#YG-AUTO-VLESS
-trojan://ygcf2026pass@172.237.65.217:443?security=tls&type=ws&host=vretu-23-97-62-117.free.pinggy.net&path=%2Fcf&sni=vretu-23-97-62-117.free.pinggy.net&fp=chrome&udp=false#YG-AUTO-Trojan
+vless://e62e7d33-e124-4884-9d4f-67be3b0de3ee@210.16.121.214:443?encryption=none&security=tls&type=ws&host=hmtxh-23-97-62-117.free.pinggy.net&path=%2Fcf&sni=hmtxh-23-97-62-117.free.pinggy.net&fp=chrome&udp=false#YG-AUTO-VLESS
+trojan://ygcf2026pass@210.16.121.214:443?security=tls&type=ws&host=hmtxh-23-97-62-117.free.pinggy.net&path=%2Fcf&sni=hmtxh-23-97-62-117.free.pinggy.net&fp=chrome&udp=false#YG-AUTO-Trojan
