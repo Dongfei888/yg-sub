@@ -1,3 +1,3 @@
-vless://e62e7d33-e124-4884-9d4f-67be3b0de3ee@z1.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=z1.trycloudflare.com&path=%2Fcf&sni=z1.trycloudflare.com&fp=chrome#YG-CF-TUNNEL
-vless://e62e7d33-e124-4884-9d4f-67be3b0de3ee@210.16.121.208:443?encryption=none&security=tls&type=ws&host=whjiu-23-97-62-114.free.pinggy.net&path=%2Fcf&sni=whjiu-23-97-62-114.free.pinggy.net&fp=chrome&udp=false#YG-AUTO-VLESS
+vless://e62e7d33-e124-4884-9d4f-67be3b0de3ee@loved-richards-mile-social.trycloudflare.com:443?encryption=none&security=tls&type=ws&host=loved-richards-mile-social.trycloudflare.com&path=%2Fcf&sni=loved-richards-mile-social.trycloudflare.com&fp=chrome#YG-CF-TUNNEL
+vless://e62e7d33-e124-4884-9d4f-67be3b0de3ee@210.16.121.208:443?encryption=none&security=tls&type=ws&host=bamwo-23-97-62-132.free.pinggy.net&path=%2Fcf&sni=bamwo-23-97-62-132.free.pinggy.net&fp=chrome&udp=false#YG-AUTO-VLESS
 vless://e62e7d33-e124-4884-9d4f-67be3b0de3ee@yg-vless.1223620575.workers.dev:443?encryption=none&security=tls&type=ws&host=yg-vless.1223620575.workers.dev&path=%2Fcf&sni=yg-vless.1223620575.workers.dev&fp=chrome#YG-CF-WORKER
